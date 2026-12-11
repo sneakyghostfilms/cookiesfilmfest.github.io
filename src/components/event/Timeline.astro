@@ -16,7 +16,7 @@ const { items } = Astro.props;
     <div class="timeline-item">
       <div class="timeline-dot"></div>
       <div class="timeline-content">
-        <h4 class="timeline-title">{item.title}</h4>
+        <h4 class="timeline-title festival-item-title">{item.title}</h4>
         <p>{item.date}</p>
       </div>
     </div>
@@ -48,9 +48,6 @@ const { items } = Astro.props;
   }
 
   .timeline-title {
-    font-weight: 700;
-    font-size: 1.1rem;
-    color: var(--color-secondary);
     margin-bottom: 0.25rem;
   }
 </style>

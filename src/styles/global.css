@@ -230,6 +230,13 @@ h4, h5, h6, .smaller-heading {
   letter-spacing: 0.02em;
 }
 
+/* Shared type for the festival's schedule entries and performer names. */
+.festival-item-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--color-secondary);
+}
+
 /* Animation classes */
 .animate-fade-in {
   animation: fadeIn 1s ease forwards;

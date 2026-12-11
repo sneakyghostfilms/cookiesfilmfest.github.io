@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
 import darin from "../assets/comedians/2027/darin-dinapoli.webp";
 import mary from "../assets/comedians/mary-warwick.jpg";
 import trevor from "../assets/comedians/2027/trevor-austin.webp";
@@ -58,25 +59,31 @@ const lineup = [
       lineup.map(({ name, role, image, position, profile, platform }) => (
         <li class:list={{ "music-card": platform === "YouTube" }}>
           <a
-            class="comic-link"
+            class="portrait comic-link"
             href={profile}
             aria-label={`${name} on ${platform} (${role})`}
           >
-            <div class="portrait">
-              <Image
-                src={image}
-                alt=""
-                width={Math.min(image.width, 800)}
-                format="webp"
-                style={`object-position: ${position}`}
+            <Image
+              src={image}
+              alt=""
+              width={Math.min(image.width, 800)}
+              format="webp"
+              style={`object-position: ${position}`}
+            />
+            <span class="platform-icon" aria-hidden="true">
+              <Icon
+                name={
+                  platform === "YouTube"
+                    ? "fa-brands:youtube"
+                    : "fa-brands:instagram"
+                }
               />
-            </div>
-            <div class="caption">
-              <span class="block-label">{role.replace("Stand-up · ", "")}</span>
-              <h5>{name}</h5>
-              <span class="profile-label">{platform} ↗</span>
-            </div>
+            </span>
           </a>
+          <div class="caption">
+            <span class="block-label">{role.replace("Stand-up · ", "")}</span>
+            <h5>{name}</h5>
+          </div>
         </li>
       ))
     }
@@ -125,23 +132,24 @@ const lineup = [
   }
   .comic-link {
     display: block;
-    height: 100%;
-    color: inherit;
-    text-decoration: none;
+    position: relative;
   }
   .comic-link:focus-visible {
     outline: 3px solid var(--color-secondary);
-    outline-offset: -4px;
-    border-radius: inherit;
+    outline-offset: 1px;
   }
-  .profile-label {
-    display: inline-block;
-    margin-top: 0.4rem;
-    color: var(--color-text-offset);
-    font-size: 0.85rem;
-    font-style: normal;
-    text-decoration: underline;
-    text-underline-offset: 0.18em;
+  .platform-icon {
+    position: absolute;
+    inset: auto 0.23rem 0.23rem auto;
+    display: grid;
+    place-items: center;
+    width: 1.45rem;
+    height: 1.45rem;
+    border-radius: 0.3rem;
+    background: rgba(34, 26, 53, 0.9);
+    color: #fff;
+    font-size: 0.86rem;
+    pointer-events: none;
   }
   .portrait {
     aspect-ratio: 1;
@@ -176,8 +184,7 @@ const lineup = [
     .live-lineup {
       margin-inline: -0.65rem;
     }
-    .caption .block-label,
-    .profile-label {
+    .caption .block-label {
       white-space: nowrap;
     }
     .caption .block-label {
@@ -200,13 +207,16 @@ const lineup = [
       font-size: clamp(0.82rem, 3.6vw, 1.2rem);
       overflow-wrap: normal;
     }
-    .profile-label {
-      font-size: 0.64rem;
+    .platform-icon {
+      width: 1.05rem;
+      height: 1.05rem;
+      font-size: 0.68rem;
+      inset: auto 0.15rem 0.15rem auto;
     }
     .music-card {
       grid-column: 1 / -1;
     }
-    .music-card .comic-link {
+    .music-card {
       display: grid;
       grid-template-columns: minmax(0, 39%) 1fr;
       align-items: center;

@@ -1,6 +1,7 @@
 ---
 import SectionLayout from "../layouts/section-layout.astro";
 import Timeline from "./event/Timeline.astro";
+import LiveComedyLineup from "./standup-lineup.astro";
 import Testimonial from "./event/Testimonial.astro";
 
 const timelineItems = [
@@ -75,19 +76,7 @@ const videoTestimonials = [
           <h3 class="experience-title" id="experience-title">What to Expect at Our Festival</h3>
 
           <div class="experience-showcase">
-            <div class="experience-row">
-              <div class="experience-copy">
-                <p class="experience-kicker">Live Performance</p>
-                <p class="experience-caption">Standup comedy and improvised music woven into each film block</p>
-              </div>
-              <div class="experience-photo-wrap experience-photo-wrap-compact">
-                <img
-                  src="/assets/2026-event-photos/live-comedy-stage.jpg"
-                  alt="A comedian performing with a microphone on stage during the 2026 festival"
-                  class="experience-photo experience-photo-wide"
-                />
-              </div>
-            </div>
+            <LiveComedyLineup />
 
             <div class="experience-row experience-row-reverse">
               <div class="experience-copy">

@@ -1,0 +1,234 @@
+---
+import { Image } from "astro:assets";
+import darin from "../assets/comedians/2027/darin-dinapoli.webp";
+import mary from "../assets/comedians/mary-warwick.jpg";
+import trevor from "../assets/comedians/2027/trevor-austin.webp";
+import samantha from "../assets/comedians/2027/samantha-bentley.webp";
+
+const lineup = [
+  {
+    name: "Mary Warwick",
+    profile: "https://www.instagram.com/marywarwickcomedy/",
+    role: "Stand-up · Block 1",
+    platform: "Instagram",
+    image: mary,
+    position: "50% 27%",
+  },
+  {
+    name: "Trevor Austin",
+    profile: "https://www.instagram.com/trevoraustincomedy/",
+    role: "Stand-up · Block 2",
+    platform: "Instagram",
+    image: trevor,
+    position: "50% 27%",
+  },
+  {
+    name: "Samantha Bentley",
+    profile: "https://www.instagram.com/comedian_samantha_bentley/",
+    role: "Stand-up · Block 3",
+    platform: "Instagram",
+    image: samantha,
+    position: "center",
+  },
+  {
+    name: "Darin DiNapoli",
+    profile: "https://www.youtube.com/@magictrayday",
+    role: "Comedy music · All blocks",
+    platform: "YouTube",
+    image: darin,
+    position: "85% center",
+  },
+];
+---
+
+<div
+  id="stand-up"
+  class="live-lineup"
+  role="region"
+  aria-labelledby="live-lineup-title"
+>
+  <h4 id="live-lineup-title">Live comedy lineup</h4>
+  <p class="intro">
+    Each block opens with comedy music from Darin DiNapoli of Magic Tray Day.
+    Mary, Trevor, and Samantha each do a stand-up set after intermission in
+    their block.
+  </p>
+  <ul class="comics" role="list">
+    {
+      lineup.map(({ name, role, image, position, profile, platform }) => (
+        <li class:list={{ "music-card": platform === "YouTube" }}>
+          <a
+            class="comic-link"
+            href={profile}
+            aria-label={`${name} on ${platform} (${role})`}
+          >
+            <div class="portrait">
+              <Image
+                src={image}
+                alt=""
+                width={Math.min(image.width, 800)}
+                format="webp"
+                style={`object-position: ${position}`}
+              />
+            </div>
+            <div class="caption">
+              <span class="block-label">{role.replace("Stand-up · ", "")}</span>
+              <h5>{name}</h5>
+              <span class="profile-label">{platform} ↗</span>
+            </div>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</div>
+
+<style>
+  .block-label {
+    color: var(--color-text-offset);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+  }
+  .live-lineup h4 {
+    color: var(--color-secondary);
+    font-family: "Inter Variable", "Inter", sans-serif;
+    font-size: clamp(1.25rem, 3vw, 1.6rem);
+    font-weight: 750;
+    text-align: center;
+    margin: 0 0 0.5rem;
+  }
+  .intro {
+    color: var(--color-text);
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 400;
+    max-width: 38rem;
+    margin-inline: auto;
+    line-height: 1.55;
+  }
+  .comics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.5rem, 2vw, 1rem);
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem auto 1rem;
+    max-width: 34rem;
+  }
+  .comics li {
+    overflow: hidden;
+    border-radius: 0.75rem;
+    background: var(--color-background-darker);
+    border: 1px solid var(--color-primary-light);
+  }
+  .comic-link {
+    display: block;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+  }
+  .comic-link:focus-visible {
+    outline: 3px solid var(--color-secondary);
+    outline-offset: -4px;
+    border-radius: inherit;
+  }
+  .profile-label {
+    display: inline-block;
+    margin-top: 0.4rem;
+    color: var(--color-text-offset);
+    font-size: 0.85rem;
+    font-style: normal;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+  .portrait {
+    aspect-ratio: 1;
+    margin: 0.45rem 0.45rem 0;
+    border-radius: 0.38rem;
+    overflow: hidden;
+  }
+  .portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .caption {
+    padding: 0.5rem clamp(0.4rem, 1.5vw, 0.75rem) 0.7rem;
+  }
+  .caption h5 {
+    color: var(--color-secondary);
+    font-style: normal;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: clamp(1rem, 2.1vw, 1.35rem);
+    line-height: 1.15;
+    font-weight: 600;
+    margin: 0.15rem 0 0;
+  }
+  .caption .block-label {
+    font-size: 0.66rem;
+    letter-spacing: 0.055em;
+    font-style: normal;
+  }
+  @media (max-width: 819px) {
+    .live-lineup {
+      margin-inline: -0.65rem;
+    }
+    .caption .block-label,
+    .profile-label {
+      white-space: nowrap;
+    }
+    .caption .block-label {
+      font-size: 0.62rem;
+    }
+    .music-card .block-label {
+      white-space: normal;
+    }
+
+    .comics {
+      gap: clamp(0.35rem, 1.5vw, 0.75rem);
+    }
+    .portrait {
+      margin: 0.22rem 0.22rem 0;
+    }
+    .caption {
+      padding: 0.35rem 0.3rem 0.55rem;
+    }
+    .caption h5 {
+      font-size: clamp(0.82rem, 3.6vw, 1.2rem);
+      overflow-wrap: normal;
+    }
+    .profile-label {
+      font-size: 0.64rem;
+    }
+    .music-card {
+      grid-column: 1 / -1;
+    }
+    .music-card .comic-link {
+      display: grid;
+      grid-template-columns: minmax(0, 39%) 1fr;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.3rem;
+    }
+    .music-card .portrait {
+      margin: 0;
+    }
+    .music-card .caption {
+      padding: 0.4rem;
+    }
+  }
+  @media (max-width: 360px) {
+    .live-lineup {
+      margin-inline: -1.4rem;
+    }
+  }
+  @media (min-width: 820px) {
+    .comics {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      max-width: none;
+    }
+  }
+</style>

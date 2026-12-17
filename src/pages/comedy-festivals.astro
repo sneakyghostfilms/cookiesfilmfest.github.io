@@ -621,6 +621,10 @@ function formatLocation(city: string, state: string | null) {
         'September': 9, 'October': 10, 'November': 11, 'December': 12
       };
 
+      // A festival whose month isn't one plain month name (e.g. "Monthly",
+      // "May, November", "August (every 2 years)") sorts after December.
+      const noSingleMonth = 13;
+
       document.addEventListener('DOMContentLoaded', () => {
         const sortButtons = document.querySelectorAll('.sort-btn');
         const tableBody = document.querySelector('tbody');
@@ -643,7 +647,7 @@ function formatLocation(city: string, state: string | null) {
             card: cards[index],
             name: name,
             month: month,
-            monthNum: monthOrder[month] || 0,
+            monthNum: monthOrder[month] || noSingleMonth,
             isOurFestival: isOurFestival,
             originalIndex: index
           };

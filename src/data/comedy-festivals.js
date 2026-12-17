@@ -204,6 +204,15 @@ export const comedyFestivals = [
     submissionUrl: "https://filmfreeway.com/VailComedyFestival",
   },
   {
+    name: "FINTCH - Festival Internacional de Cinema de Humor",
+    city: "Rio de Janeiro",
+    state: null,
+    country: "Brazil",
+    month: "August (every 2 years)",
+    website: "https://fintch.com.br/",
+    submissionUrl: "https://filmfreeway.com/FINTCH",
+  },
+  {
     name: "FUNCINEMA International Comedy Film Festival",
     city: "Mar del Plata",
     state: null,
@@ -361,6 +370,15 @@ export const comedyFestivals = [
       "https://icomfilmfest.com/en/about-festival/festival-statute",
   },
   {
+    name: "Iron Mule Short Comedy Film Festival",
+    city: "New York",
+    state: "NY",
+    country: "USA",
+    month: "Monthly",
+    website: "https://filmfreeway.com/IronMuleFilmFestival",
+    submissionUrl: "https://filmfreeway.com/IronMuleFilmFestival",
+  },
+  {
     name: "Just For Laughs Shorts",
     city: "Montreal",
     state: "QC",
@@ -389,6 +407,18 @@ export const comedyFestivals = [
     month: "May",
     website: "https://www.lafilmfestivals.com/la-comedy-fest",
     submissionUrl: "https://filmfreeway.com/LACOMEDYFESTIVAL",
+  },
+  // NOTE: LA Comedy Shorts is run by the same team (FlowFeel Arts) as
+  // "Los Angeles Comedy Film Festival" below, but is a separate listing with
+  // its own date and venue. It is unrelated to "LA Comedy Festival" above.
+  {
+    name: "LA Comedy Shorts",
+    city: "Los Angeles",
+    state: "CA",
+    country: "USA",
+    month: "December",
+    website: "https://filmfreeway.com/LAComedyShorts",
+    submissionUrl: "https://filmfreeway.com/LAComedyShorts",
   },
   {
     name: "Laugh After Dark ComedyFest",
@@ -632,6 +662,24 @@ export const comedyFestivals = [
     submissionUrl: "https://filmfreeway.com/TheComedyFilmFestival",
   },
   {
+    name: "The International Comedy and Art Film Festival",
+    city: "Toronto",
+    state: "ON",
+    country: "Canada",
+    month: "September",
+    website: "https://www.ticaff.com/",
+    submissionUrl: "https://filmfreeway.com/TICAFF",
+  },
+  {
+    name: "The Muses Comedy Horror Film Festival",
+    city: "Nashville",
+    state: "TN",
+    country: "USA",
+    month: "October",
+    website: "https://filmfreeway.com/TheMusesComedyHorrorFilmFestival",
+    submissionUrl: "https://filmfreeway.com/TheMusesComedyHorrorFilmFestival",
+  },
+  {
     name: "Toronto Indie Funny Film Festival",
     city: "Toronto",
     state: "ON",
@@ -639,6 +687,15 @@ export const comedyFestivals = [
     month: "April",
     website: "https://www.tifff.net/",
     submissionUrl: "https://filmfreeway.com/IndieFunny",
+  },
+  {
+    name: "Toronto Sketch Comedy Film Festival",
+    city: "Toronto",
+    state: "ON",
+    country: "Canada",
+    month: "March",
+    website: "https://torontosketchfest.com/apply/film-festival/",
+    submissionUrl: "https://filmfreeway.com/TOsketchfest",
   },
   {
     name: "Trikala International Comedy Film Festival",
@@ -657,6 +714,15 @@ export const comedyFestivals = [
     month: "October",
     website: "https://vifff.ch",
     submissionUrl: "https://filmfreeway.com/vifff",
+  },
+  {
+    name: "Whittier Comedy Film Festival",
+    city: "Whittier",
+    state: "CA",
+    country: "USA",
+    month: "October",
+    website: "https://whittierfilmfestival.com/",
+    submissionUrl: "https://filmfreeway.com/WhittierFilmFestival",
   },
   {
     name: "Women's Comedy Film Festival in Atlanta",

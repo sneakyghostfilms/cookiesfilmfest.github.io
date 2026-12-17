@@ -502,5 +502,54 @@
     "city": "Trikala",
     "state": null,
     "country": "Greece"
+  },
+  "FINTCH - Festival Internacional de Cinema de Humor": {
+    "lat": -22.9110137,
+    "lng": -43.2093727,
+    "city": "Rio de Janeiro",
+    "state": null,
+    "country": "Brazil"
+  },
+  "Iron Mule Short Comedy Film Festival": {
+    "lat": 40.7127281,
+    "lng": -74.0060152,
+    "city": "New York",
+    "state": "NY",
+    "country": "USA"
+  },
+  "The International Comedy and Art Film Festival": {
+    "lat": 43.6534817,
+    "lng": -79.3839347,
+    "city": "Toronto",
+    "state": "ON",
+    "country": "Canada"
+  },
+  "The Muses Comedy Horror Film Festival": {
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "city": "Nashville",
+    "state": "TN",
+    "country": "USA"
+  },
+  "Toronto Sketch Comedy Film Festival": {
+    "lat": 43.6534817,
+    "lng": -79.3839347,
+    "city": "Toronto",
+    "state": "ON",
+    "country": "Canada"
+  },
+  "Whittier Comedy Film Festival": {
+    "lat": 33.9749136,
+    "lng": -118.0338664,
+    "city": "Whittier",
+    "state": "CA",
+    "country": "USA"
+  },
+  "LA Comedy Shorts": {
+    "lat": 34.0536923,
+    "lng": -118.2427676,
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA"
   }
 }

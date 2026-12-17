@@ -83,13 +83,6 @@
     "state": "NY",
     "country": "USA"
   },
-  "Palm Springs International Comedy Festival": {
-    "lat": 33.8246269,
-    "lng": -116.540303,
-    "city": "Palm Springs",
-    "state": "CA",
-    "country": "USA"
-  },
   "1 World Comedy Film Festival": {
     "lat": 55.9533456,
     "lng": -3.1883749,
@@ -117,27 +110,6 @@
     "city": "Atlanta",
     "state": "GA",
     "country": "USA"
-  },
-  "Bagogo - It's All Comedy!": {
-    "lat": 45.4641943,
-    "lng": 9.1896346,
-    "city": "Milano",
-    "state": null,
-    "country": "Italy"
-  },
-  "Dark Comedy Film Festival": {
-    "lat": 34.0536909,
-    "lng": -118.242766,
-    "city": "Los Angeles",
-    "state": "CA",
-    "country": "USA"
-  },
-  "Film 4 Fun - International Comedy Short Film Festival": {
-    "lat": 44.4361414,
-    "lng": 26.1027202,
-    "city": "Bucharest",
-    "state": null,
-    "country": "Romania"
   },
   "Funny Life Film Festival": {
     "lat": 51.5074456,
@@ -259,9 +231,9 @@
     "country": "Morocco"
   },
   "Short Com International Comedy Film and Animation Festival": {
-    "lat": 55.9533456,
-    "lng": -3.1883749,
-    "city": "Edinburgh",
+    "lat": 51.5074456,
+    "lng": -0.1277653,
+    "city": "London",
     "state": null,
     "country": "United Kingdom"
   },
@@ -405,13 +377,6 @@
     "state": "WA",
     "country": "USA"
   },
-  "Charcajada Film Fest": {
-    "lat": 39.611263,
-    "lng": -1.7928416,
-    "city": "Campillo de Altobuey",
-    "state": null,
-    "country": "Spain"
-  },
   "Comicron - International Comic Short Film Festival": {
     "lat": 41.2871143,
     "lng": 14.6922875,
@@ -481,5 +446,61 @@
     "city": "Melbourne",
     "state": "VIC",
     "country": "Australia"
+  },
+  "Funny Under Fifteen Minutes Comedy Film Festival": {
+    "lat": 42.8268798,
+    "lng": -75.5444159,
+    "city": "Hamilton",
+    "state": "NY",
+    "country": "USA"
+  },
+  "Laugh After Dark ComedyFest": {
+    "lat": 36.1674263,
+    "lng": -115.1484131,
+    "city": "Las Vegas",
+    "state": "NV",
+    "country": "USA"
+  },
+  "Boulder Comedy Film Festival": {
+    "lat": 40.0149856,
+    "lng": -105.270545,
+    "city": "Boulder",
+    "state": "CO",
+    "country": "USA"
+  },
+  "COMEDY FEST - Isle of Laughter": {
+    "lat": 45.1459664,
+    "lng": 14.6629678,
+    "city": "Šilo",
+    "state": null,
+    "country": "Croatia"
+  },
+  "Rhino Comedy Shorts Film Festival": {
+    "lat": 41.1151372,
+    "lng": -74.1493948,
+    "city": "Suffern",
+    "state": "NY",
+    "country": "USA"
+  },
+  "SHORT Festivalowski": {
+    "lat": 52.5464521,
+    "lng": 19.7008606,
+    "city": "Płock",
+    "state": null,
+    "country": "Poland"
+  },
+  "Toronto Indie Funny Film Festival": {
+    "lat": 43.6534817,
+    "lng": -79.3839347,
+    "city": "Toronto",
+    "state": "ON",
+    "country": "Canada"
+  },
+  "Trikala International Comedy Film Festival": {
+    "lat": 39.5560869,
+    "lng": 21.7678844,
+    "city": "Trikala",
+    "state": null,
+    "country": "Greece"
   }
 }

@@ -273,6 +273,14 @@ export const festivals = [
     submissionUrl: "https://filmfreeway.com/PhiladelphiaUnnamedFilmFestival"
   },
   {
+    name: "Philly Sketchfest Comedy Film Festival",
+    city: "Philadelphia",
+    month: "June",
+    website: "https://phillysketchfest.com/",
+    genre: "Comedy",
+    submissionUrl: "https://filmfreeway.com/PhillySketchfest"
+  },
+  {
     name: "Phoenixville Film Festival",
     city: "Phoenixville",
     month: "September",

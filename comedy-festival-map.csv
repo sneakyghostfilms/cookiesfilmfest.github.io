@@ -1,40 +1,38 @@
 Name,Type,Latitude,Longitude,Description,Website,Submission
-1 World Comedy Film Festival,Comedy Festival,55.9633456,-3.1883749,"Location: Edinburgh, United Kingdom
-Event Month: January",https://wwcsff.com/1worldcomedy/,https://filmfreeway.com/1WorldComedyLiveFilmFestival
+1 World Comedy Film Festival,Comedy Festival,55.9533456,-3.1883749,"Location: Edinburgh, United Kingdom
+Event Month: February",https://wwcsff.com/1worldcomedy/,https://filmfreeway.com/1WorldComedyLiveFilmFestival
 24 Risas por Segundo,Comedy Festival,19.4326296,-99.1331785,"Location: Mexico City, Mexico
 Event Month: May",https://festival24risas.com/,https://filmfreeway.com/24RisasporSegundo
 All Comedy Short Film Festival,Comedy Festival,30.3321838,-81.655651,"Location: Jacksonville, FL, USA
 Event Month: May",https://allshortfilms.com/comedy/,https://filmfreeway.com/AllComedyShortFilmFestival
 All The Laughs Comedy Awards,Comedy Festival,33.764465699999995,-84.3898151,"Location: Atlanta, GA, USA
-Event Month: September",https://www.atlcomedyawards.com/,https://filmfreeway.com/AllTheLaughsComedyAwards
+Event Month: September",https://www.allthelaughs.org/,https://filmfreeway.com/AllTheLaughsComedyAwards
 Alpe d'Huez International Comedy Film Festival,Comedy Festival,45.092401,6.0699443,"Location: Alpe d'Huez, France
 Event Month: January",https://www.festival-alpedhuez.com,https://www.festival-alpedhuez.com/inscrire-un-film/
 Atlanta Comedy Film Festival,Comedy Festival,33.7544657,-84.3798151,"Location: Atlanta, GA, USA
-Event Month: November",https://cinemalife.org/atlanta-comedy-film-festival/,https://filmfreeway.com/AtlantaComedyFilmFestival
-Bagogo - It's All Comedy!,Comedy Festival,45.4641943,9.1896346,"Location: Milano, Italy
-Event Month: October",https://www.bagogo.it/,https://filmfreeway.com/bagogo-itsallcomedy
+Event Month: January",https://cinemalife.org/atlanta-comedy-film-festival/,https://filmfreeway.com/AtlantaComedyFilmFestival
 Begur Costa Brava Film Fest,Comedy Festival,41.9541918,3.2088349,"Location: Begur, Spain
 Event Month: October",https://begurfilmfest.com,https://filmfreeway.com/FestivalInternacionaldeCinemadeComediadeBegur
 BoneBat Comedy of Horrors Film Fest,Comedy Festival,47.6038321,-122.330062,"Location: Seattle, WA, USA
 Event Month: April",https://www.bonebatfilmfest.com,https://filmfreeway.com/BoneBatComedyofHorrorsFilmFest
-Broad Humor Film Festival,Comedy Festival,34.0686909,-118.242766,"Location: Los Angeles, CA, USA
-Event Month: August",https://www.broadhumorfilmfest.com,https://filmfreeway.com/TheBroadHumorFilmFestival
+Boulder Comedy Film Festival,Comedy Festival,40.0149856,-105.270545,"Location: Boulder, CO, USA
+Event Month: June",https://filmfreeway.com/BoulderComedyFilmFestival,https://filmfreeway.com/BoulderComedyFilmFestival
+Broad Humor Film Festival,Comedy Festival,34.0636909,-118.242766,"Location: Los Angeles, CA, USA
+Event Month: September",https://www.broadhumorfilmfest.com,https://filmfreeway.com/TheBroadHumorFilmFestival
 Canadian International Comedy Film Festival,Comedy Festival,49.8955367,-97.1384584,"Location: Winnipeg, MB, Canada
-Event Month: November",https://www.cicff.ca,https://filmfreeway.com/CICFF
-Charcajada Film Fest,Comedy Festival,39.611263,-1.7928416,"Location: Campillo de Altobuey, Spain
-Event Month: April",https://filmfreeway.com/CharcajadaFilmFest,https://filmfreeway.com/CharcajadaFilmFest
+Event Month: February",https://www.cicff.ca,https://filmfreeway.com/CICFF
 Comedy Campout,Comedy Festival,34.1356915,-116.0543506,"Location: Twentynine Palms, CA, USA
 Event Month: April",https://www.desertcomedycampout.com/,https://filmfreeway.com/ComedyCampout
+COMEDY FEST - Isle of Laughter,Comedy Festival,45.1459664,14.6629678,"Location: Šilo, Croatia
+Event Month: July",https://www.spirit-ri.hr/english/comedy-film-fest/,https://filmfreeway.com/COMEDYFEST-IsleofLaughter
 Comedy Film Fest,Comedy Festival,43.5028121,11.8816631,"Location: Puglia, Italy
-Event Month: July",https://www.comedyfilmfest.it/,https://filmfreeway.com/ComedyFilmFest
+Event Month: July",https://filmfreeway.com/ComedyFilmFest,https://filmfreeway.com/ComedyFilmFest
 Comicron - International Comic Short Film Festival,Comedy Festival,41.2871143,14.6922875,"Location: Pontelandolfo, Italy
-Event Month: September",https://www.comicron.eu,https://filmfreeway.com/ComicronFilmFestival
+Event Month: May",https://www.comicron.eu,https://filmfreeway.com/ComicronFilmFestival
 Cookies & Comedy Film Festival,Comedy Festival,40.4416941,-79.9900861,"Location: Pittsburgh, PA, USA
 Event Month: March",https://www.cookiesfilmfest.com,https://filmfreeway.com/CookiesFilmFest
-Dark Comedy Film Festival,Comedy Festival,34.058326154915626,-118.22850015225558,"Location: Los Angeles, CA, USA
-Event Month: May",https://www.darkcomedyff.com/,https://filmfreeway.com/DarkComedyFilmFestival
 Dublin International Comedy Film Festival,Comedy Festival,53.3493795,-6.2605593,"Location: Dublin, Ireland
-Event Month: November",https://www.dublininternationalcomedyfilmfest.com,https://filmfreeway.com/DublinInternationalComedyFilmFestivalDICFF
+Event Month: December",https://www.dublininternationalcomedyfilmfest.com,https://filmfreeway.com/DublinInternationalComedyFilmFestivalDICFF
 Festival de Cine de Comedia de Tarazona y el Moncayo,Comedy Festival,41.9065093,-1.7216461,"Location: Tarazona, Spain
 Event Month: August",https://www.cinetarazonaymoncayo.es,https://filmmakers.festhome.com/en/festival/festival-de-cine-de-comedia-de-tarazona-y-el-moncayo
 Festival du Court Métrage d'Humour de Meudon,Comedy Festival,48.8126688,2.2385432,"Location: Meudon, France
@@ -43,96 +41,104 @@ Festival Internacional de Cine de Comedia de Cuenca,Comedy Festival,40.0661031,-
 Event Month: May",https://www.festivalcinecomedia.com,https://filmmakers.festhome.com/en/festival/ficcue-festival-internacional-de-cine-de-comedia-en-cuenca
 Festival RIR - International Comedy Short Film Festival,Comedy Festival,42.1930557,-7.8045042,"Location: Allariz, Spain
 Event Month: September",https://festivalrir.com,https://filmmakers.festhome.com/en/festival/rir-festival-internacional-de-curtametraxes-de-comedia
-Film 4 Fun - International Comedy Short Film Festival,Comedy Festival,44.4361414,26.1027202,"Location: Bucharest, Romania
-Event Month: November",https://www.film4fun.ro/,https://filmfreeway.com/Film4Fun-InternationalShortFilmFestival
 FILM@Vail Comedy Festival,Comedy Festival,39.6438028,-106.3888231,"Location: Vail, CO, USA
 Event Month: May",https://www.vailcomedyfestival.com,https://filmfreeway.com/VailComedyFestival
 FUNCINEMA International Comedy Film Festival,Comedy Festival,-37.9976168,-57.5482079,"Location: Mar del Plata, Argentina
 Event Month: September",https://www.funcinema.com.ar,https://filmfreeway.com/FUNCINEMA
-Funny Life Film Festival,Comedy Festival,51.517445599999995,-0.1277653,"Location: London, United Kingdom
-Event Month: March",https://www.thefunnylifefilmfestival.com/,https://filmfreeway.com/FunnyLifeFilmFestival
+Funny Life Film Festival,Comedy Festival,51.5224456,-0.1277653,"Location: London, United Kingdom
+Event Month: October",https://www.thefunnylifefilmfestival.com/,https://filmfreeway.com/FunnyLifeFilmFestival
+Funny Under Fifteen Minutes Comedy Film Festival,Comedy Festival,42.8268798,-75.5444159,"Location: Hamilton, NY, USA
+Event Month: March",https://filmfreeway.com/FunnyUnderFifteen,https://filmfreeway.com/FunnyUnderFifteen
 GELOS Comedy Film Festival,Comedy Festival,55.7505412,37.6174782,"Location: Moscow, Russia
 Event Month: April",http://gelosfilmfest.ru/,https://filmfreeway.com/GelosComedyFilmFestival
-Giggle Film Festival,Comedy Festival,51.5074456,-0.1177653,"Location: London, United Kingdom
+Giggle Film Festival,Comedy Festival,51.512080854915624,-0.1134994522555727,"Location: London, United Kingdom
 Event Month: November",https://gigglefilmfestival.org,https://filmfreeway.com/GiggleFilmFestival
 Georgia Comedy Film Festival,Comedy Festival,33.7444657,-84.3898151,"Location: Atlanta, GA, USA
-Event Month: April",https://filmfestivalcircuit.com/festival/georgia-comedy-film-festival,https://filmfreeway.com/georgiacomedyfilmfestival
+Event Month: March",https://filmfestivalcircuit.com/festival/georgia-comedy-film-festival,https://filmfreeway.com/georgiacomedyfilmfestival
 Golden Smile International Film Festival,Comedy Festival,52.6702278,4.7011616,"Location: Bergen, Netherlands
-Event Month: January",https://goldensmile.festivee.com/,https://filmfreeway.com/GoldenSmileInternationalFilmFestival
-Great Canadian Comedy Film Festival,Comedy Festival,43.6534817,-79.3839347,"Location: Toronto, ON, Canada
-Event Month: November",https://www.greatcanadianfilmfestivals.com,https://filmfreeway.com/TheGreatCanadianComedyFilmFestival
+Event Month: January",https://goldensmile.festivee.com/,https://filmmakers.festhome.com/en/festival/golden-smile-international-film-festival
+Great Canadian Comedy Film Festival,Comedy Festival,43.6634817,-79.3839347,"Location: Toronto, ON, Canada
+Event Month: December",https://www.greatcanadianfilmfestivals.com,https://filmfreeway.com/TheGreatCanadianComedyFilmFestival
 Guayaquil International Comedy Film Festival,Comedy Festival,-2.2895167,-80.0983887,"Location: Guayaquil, Ecuador
 Event Month: July",https://gicoff.blogspot.com/,https://filmfreeway.com/GICOFF
 Ha Ha Harvest Comedy and Film Festival,Comedy Festival,40.7215682,-74.047455,"Location: Jersey City, NJ, USA
-Event Month: November",https://hahaharvest.com,https://filmfreeway.com/HaHaHarvestComedyandFilmFestival
+Event Month: November",https://filmfreeway.com/HaHaHarvestComedyandFilmFestival,https://filmfreeway.com/HaHaHarvestComedyandFilmFestival
 HaHa Fest,Comedy Festival,42.8579536,-70.9300921,"Location: Amesbury, MA, USA
-Event Month: June",https://hahafest.wixsite.com/hahafest,https://filmfreeway.com/HaHaFest
+Event Month: September",https://hahafest.wixsite.com/hahafest,https://filmfreeway.com/HaHaFest
 HaHaArt Film Festival,Comedy Festival,39.9161851,-8.6279171,"Location: Pombal, Portugal
 Event Month: October",https://hahaartfilmfestival.pt/en/,https://filmfreeway.com/HaHaArtFilmFestival
 Hamptons Comedy Film Fest,Comedy Festival,40.9377598,-72.3009705,"Location: Bridgehampton, NY, USA
-Event Month: May",https://www.sticksandstonescomedyclub.com/pages/hamptons-comedy-festival,https://filmfreeway.com/HamptonsComedyFestival
+Event Month: June",https://www.sticksandstonescomedyclub.com/pages/hamptons-comedy-festival,https://filmfreeway.com/HamptonsComedyFestival
 Houston Comedy Film Festival,Comedy Festival,29.7689382,-95.3676974,"Location: Houston, TX, USA
-Event Month: November",https://houstoncomedyfilmfestival.com/,https://filmfreeway.com/HoustonComedyFilmFestival
+Event Month: October",https://houstoncomedyfilmfestival.com/,https://filmfreeway.com/HoustonComedyFilmFestival
 HollyShorts Comedy Film Festival,Comedy Festival,34.1469416,-118.2478471,"Location: Glendale, CA, USA
 Event Month: May",https://www.hollyshortscomedy.com,https://filmfreeway.com/hollyshortscomedy
 Humor en Corto,Comedy Festival,43.2065921,-2.8873537,"Location: Arrigorriaga, Spain
-Event Month: November",http://www.humorencorto.com,https://filmfreeway.com/humor-en-corto
+Event Month: December",https://humorencorto.com/,https://filmfreeway.com/HumorenCorto
 International Comedy Film Festival,Comedy Festival,49.1443265,15.003354,"Location: Jindřichův Hradec, Czech Republic
 Event Month: May",https://icomfilmfest.com/en,https://icomfilmfest.com/en/about-festival/festival-statute
 Just For Laughs Shorts,Comedy Festival,45.5031824,-73.5698065,"Location: Montreal, QC, Canada
 Event Month: July",https://montreal.hahaha.com/,https://filmfreeway.com/JFLShorts
 Killer Valley Comedy Film Festival,Comedy Festival,42.1972487,-122.7153995,"Location: Ashland, OR, USA
-Event Month: December",https://killervalleyfilmfestival.com/comedy-film-festival/,https://filmfreeway.com/KillerValleyComedyFilmFestival
-LA Comedy Festival,Comedy Festival,34.04155564508437,-118.23394922121561,"Location: Los Angeles, CA, USA
+Event Month: February",https://killervalleyfilmfestival.com/comedy-film-festival/,https://filmfreeway.com/KillerValleyComedyFilmFestival
+LA Comedy Festival,Comedy Festival,34.0536909,-118.232766,"Location: Los Angeles, CA, USA
 Event Month: May",https://www.lafilmfestivals.com/la-comedy-fest,https://filmfreeway.com/LACOMEDYFESTIVAL
+Laugh After Dark ComedyFest,Comedy Festival,36.1674263,-115.1484131,"Location: Las Vegas, NV, USA
+Event Month: October",https://laughafterdarkcomedyfest.com/,https://filmfreeway.com/LaughAfterDarkComedyFest
 Laughing Dog Comedy Film Festival,Comedy Festival,29.748938199999998,-95.3676974,"Location: Houston, TX, USA
 Event Month: February",https://www.laughingdogcff.com,https://filmfreeway.com/LaughingDogComedyFilmFestival
 Lit Laughs International Comedy Film Festival,Comedy Festival,53.9921491,-1.5391039,"Location: Harrogate, United Kingdom
-Event Month: August",https://www.litlaughs.com,https://filmfreeway.com/LitLaughsInternationalComedyFilmFestival
-Los Angeles Comedy Film Festival,Comedy Festival,34.04155564508437,-118.2515827787844,"Location: Los Angeles, CA, USA
+Event Month: June",https://filmfreeway.com/LitLaughsInternationalComedyFilmFestival,https://filmfreeway.com/LitLaughsInternationalComedyFilmFestival
+Los Angeles Comedy Film Festival,Comedy Festival,34.0436909,-118.242766,"Location: Los Angeles, CA, USA
 Event Month: November",http://thelacff.com/,https://filmfreeway.com/LosAngelesComedyFilmFestival
 Liège International Comedy Film Festival,Comedy Festival,50.6450944,5.5736112,"Location: Liège, Belgium
-Event Month: November",https://www.fifcl.be/en,https://www.fifcl.be/en/registration-for-films-in-the-official-selection-2025-is-now-open/
-LOCO London Comedy Film Festival,Comedy Festival,51.4974456,-0.1277653,"Location: London, United Kingdom
-Event Month: May",https://locofilmfestival.com,https://filmfreeway.com/LOCOFilmFestival
-London-Worldwide Comedy Short Film Festival,Comedy Festival,51.5074456,-0.1377653,"Location: London, United Kingdom
-Event Month: November",https://worldwidecomedyshortfilmfestival.com,https://filmfreeway.com/LondonWorldwideComedyShortFilmFestival
+Event Month: November",https://www.fifcl.be/en,https://www.fifcl.be/en/espace-pro/register-a-film/
+LOCO London Comedy Film Festival,Comedy Festival,51.49531034508437,-0.1189485212156129,"Location: London, United Kingdom
+Event Month: April",https://locofilmfestival.com,https://filmfreeway.com/LOCOFilmFestival
+London-Worldwide Comedy Short Film Festival,Comedy Festival,51.49531034508437,-0.1365820787843871,"Location: London, United Kingdom
+Event Month: November",https://worldwidecomedyshortfilmfestival.com,https://filmfreeway.com/WorldwideComedyShortFilmFestival-London
 Madcap Comedy International Short Film Festival,Comedy Festival,-34.9510599,138.5925347,"Location: Goodwood, SA, Australia
-Event Month: September",https://madcapcomedyinternationalshortfilmfestival.webnode.page/,https://filmfreeway.com/TheMadcapComedyInternationalShortFilmFestival
+Event Month: April",https://madcapcomedyinternationalshortfilmfestival.webnode.page/,https://filmfreeway.com/TheMadcapComedyInternationalShortFilmFestival
 Melbourne International Comedy Festival Funny Shorts,Comedy Festival,-37.8142454,144.9631732,"Location: Melbourne, VIC, Australia
 Event Month: April",https://www.comedyfestival.com.au/funny-shorts/,https://filmfreeway.com/FunnyShorts
 Monte-Carlo Film Festival de la Comédie,Comedy Festival,43.7402961,7.426559,"Location: Monte-Carlo, Monaco
 Event Month: November",https://www.monte-carlofilmfestival.com/en,https://filmfreeway.com/MonteCarloFilmFestival
 New Jersey Comedy Film Festival,Comedy Festival,41.0401567,-74.6310081,"Location: Sparta, NJ, USA
-Event Month: September",https://www.njcomedyfilmfestival.com,https://filmfreeway.com/NewJerseyComedyFilmFestival
+Event Month: September",https://filmfreeway.com/NewJerseyComedyFilmFestival,https://filmfreeway.com/NewJerseyComedyFilmFestival
 New York Comedy Film Festival,Comedy Festival,40.7227281,-74.0060152,"Location: New York, NY, USA
 Event Month: February",https://www.comedyfilmfestivals.com/,https://filmfreeway.com/NewYorkComedyFilmFestival
 New York City Short Comedy Film Festival,Comedy Festival,40.7027281,-74.0060152,"Location: New York, NY, USA
 Event Month: November",https://nycscff.com,https://filmfreeway.com/NYCSCFF
 Over The Fence & A World of Dark Comedy Film Festival,Comedy Festival,-32.0845215,115.7794833,"Location: Hamilton Hill, WA, Australia
-Event Month: February",https://overthefence.com.au/,https://filmfreeway.com/OverTheFenceComedyFilmFestival
-Palm Springs International Comedy Festival,Comedy Festival,33.8246269,-116.540303,"Location: Palm Springs, CA, USA
-Event Month: September",https://palmspringscomedyfest.com,https://filmfreeway.com/ThePalmSpringsInternationalComedyFestival
+Event Month: April",https://overthefence.com.au/,https://filmfreeway.com/OverTheFenceComedyFilmFestival
 Philly Sketchfest Comedy Film Festival,Comedy Festival,39.9527237,-75.1635262,"Location: Philadelphia, PA, USA
 Event Month: June",https://phillysketchfest.com/,https://filmfreeway.com/PhillySketchfest
 Pigeon Laughs Short Comedy Film Festival,Comedy Festival,51.4816546,-3.1791934,"Location: Cardiff, United Kingdom
 Event Month: March",https://filmfreeway.com/PigeonLaughsShortComedyFilmFestival,https://filmfreeway.com/PigeonLaughsShortComedyFilmFestival
 PNN Academy Comedy Film Festival,Comedy Festival,34.0980031,-118.329523,"Location: Hollywood, CA, USA
-Event Month: April",https://pnnacademy.org/,https://filmfreeway.com/PNNAcademyComedyFilmFestival
+Event Month: April",https://filmfreeway.com/PNNAcademyComedyFilmFestival,https://filmfreeway.com/PNNAcademyComedyFilmFestival
 Portland Comedy Film Festival,Comedy Festival,45.5202471,-122.674194,"Location: Portland, OR, USA
-Event Month: March",https://filmfestivalcircuit.com/festival/portland-comedy-film-festival,https://filmfreeway.com/PortlandComedyFilmFestival
+Event Month: September",https://filmfestivalcircuit.com/festival/portland-comedy-film-festival,https://filmfreeway.com/PortlandComedyFilmFestival
 Pulcinella FilmFest - Festival della Commedia,Comedy Festival,40.9460532,14.3750083,"Location: Acerra, Italy
-Event Month: December",https://www.pulcinellafestival.com/en/,https://filmfreeway.com/ItalianComedyFestival-Naples
+Event Month: December",https://www.festivaldellacommedia.it/,https://filmfreeway.com/ItalianComedyFestival-Naples
 Rabat-Comedy International Film Festival,Comedy Festival,34.0218454,-6.8408929,"Location: Rabat, Morocco
-Event Month: June",https://rabat-comedy.com/?page_id=5871&lang=en,https://filmfreeway.com/Rabat-Comedy
-Short Com International Comedy Film and Animation Festival,Comedy Festival,55.9433456,-3.1883749,"Location: Edinburgh, United Kingdom
-Event Month: August",https://www.shortcom.org,https://filmfreeway.com/ShortCom
+Event Month: December",https://rabat-comedy.com/?page_id=5871&lang=en,https://filmfreeway.com/Rabat-Comedy
+Rhino Comedy Shorts Film Festival,Comedy Festival,41.1151372,-74.1493948,"Location: Suffern, NY, USA
+Event Month: April",https://rhinocomedyshortsfilmfestival.weebly.com/,https://filmfreeway.com/RhinoComedyShortsFilmFestival
+Short Com International Comedy Film and Animation Festival,Comedy Festival,51.512080854915624,-0.1420311477444273,"Location: London, United Kingdom
+Event Month: September",https://www.shortcom.org,https://filmfreeway.com/ShortCom
+SHORT Festivalowski,Comedy Festival,52.5464521,19.7008606,"Location: Płock, Poland
+Event Month: August",https://bigfestivalowski.com/short-festivalowski/,https://filmfreeway.com/SHORT-Festivalowski
 taSHORTfest - International Comedy Short Film Festival,Comedy Festival,41.3825802,2.177073,"Location: Barcelona, Spain
 Event Month: July",https://www.tashortfest.com,https://filmfreeway.com/taSHORTfest
-The 50/50 Comedy Fest,Comedy Festival,34.058326154915626,-118.25703184774443,"Location: Los Angeles, CA, USA
-Event Month: May",https://5050fest.com/,https://filmfreeway.com/5050ComedyFest
+The 50/50 Comedy Fest,Comedy Festival,34.0536909,-118.25276600000001,"Location: Los Angeles, CA, USA
+Event Month: May",https://5050fest.com/,https://filmfreeway.com/5050Comedy
 The Comedy Film Festival,Comedy Festival,30.2711286,-97.7436995,"Location: Austin, TX, USA
-Event Month: April",https://www.thecomedyfilmfest.com/,https://filmfreeway.com/TheComedyFilmFestival
+Event Month: May",https://www.thecomedyfilmfest.com/,https://filmfreeway.com/TheComedyFilmFestival
+Toronto Indie Funny Film Festival,Comedy Festival,43.6434817,-79.3839347,"Location: Toronto, ON, Canada
+Event Month: April",https://www.tifff.net/,https://filmfreeway.com/IndieFunny
+Trikala International Comedy Film Festival,Comedy Festival,39.5560869,21.7678844,"Location: Trikala, Greece
+Event Month: October",https://www.ticff.gr/en/home/,https://filmfreeway.com/ticomedyff
 Vevey International Funny Film Festival,Comedy Festival,46.4602978,6.8418655,"Location: Vevey, Switzerland
 Event Month: October",https://vifff.ch,https://filmfreeway.com/vifff
 Women's Comedy Film Festival in Atlanta,Comedy Festival,33.7544657,-84.39981510000001,"Location: Atlanta, GA, USA

@@ -1,5 +1,6 @@
 ---
 import "../../styles/index.css";
+import PageMeta from "../../components/page-meta.astro";
 import { festival2025, awardCategories2025 } from "../../data/festival2025.js";
 
 // Custom filter component for film blocks with the FilmBox component
@@ -14,8 +15,10 @@ const scheduleBlocks = festival2025.blocks;
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <meta name="generator" content={Astro.generator} />
 
-    <title>Cookies & Comedy Film Festival - Past Event 2025</title>
-    <meta name="description" content="Archive of the 2025 Cookies & Comedy Film Festival in Pittsburgh" />
+    <PageMeta
+      title="Cookies & Comedy Film Festival - Past Event 2025"
+      description="Archive of the 2025 Cookies & Comedy Film Festival in Pittsburgh"
+    />
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">

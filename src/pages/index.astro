@@ -6,14 +6,42 @@ import Header from "../components/header.astro";
 import Mission from "../components/mission.astro";
 import Contact from "../components/contact.astro";
 import Splash from "../components/splash.astro";
+import PageMeta from "../components/page-meta.astro";
 import "../styles/index.css";
 
 const { generator, site } = Astro;
-const image = new URL("/splash_screen_thumbnail.jpg?v=3", site).href;
-const wwwimage = image.startsWith("https://cookiesfilmfest.com")
-    ? image.replace("https://", "https://www.")
-    : image;
+const festivalName = "Cookies & Comedy Film Festival";
 const description = "Pittsburgh's comedy short film festival returns to the Harris Theater on March 13, 2027 — cookies included!";
+
+const eventData = {
+  "@context": "https://schema.org",
+  "@type": "Festival",
+  name: festivalName,
+  description,
+  startDate: "2027-03-13",
+  endDate: "2027-03-13",
+  eventStatus: "https://schema.org/EventScheduled",
+  eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+  url: site.href,
+  image: new URL("/splash_screen_thumbnail.jpg", site).href,
+  location: {
+    "@type": "Place",
+    name: "Harris Theater",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "809 Liberty Ave",
+      addressLocality: "Pittsburgh",
+      addressRegion: "PA",
+      postalCode: "15222",
+      addressCountry: "US",
+    },
+  },
+  organizer: {
+    "@type": "Organization",
+    name: festivalName,
+    url: site.href,
+  },
+};
 ---
 <!doctype html>
 <html lang="en" class="min-h-full motion-safe:scroll-smooth">
@@ -23,16 +51,13 @@ const description = "Pittsburgh's comedy short film festival returns to the Harr
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <meta name="generator" content={generator} />
 
-    <title>Cookies and Comedy Film Festival</title>
-    <meta name="description" content={description} />
+    <PageMeta
+      title={`${festivalName} | Pittsburgh | Shorts`}
+      description={description}
+      shareTitle={festivalName}
+    />
 
-    <!-- social media -->
-    <meta property="og:title" content="Cookies and Comedy Film Festival" />
-    <meta property="og:type" content="website" />
-    <meta property="og:description" content={description} />
-    <meta property="og:image" content={wwwimage} />
-    <meta property="og:url" content={site} />
-    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify(eventData)} />
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">

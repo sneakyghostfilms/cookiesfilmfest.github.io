@@ -1,0 +1,22 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  shareTitle?: string;
+}
+
+const { title, description, shareTitle = title } = Astro.props;
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
+const shareImage = new URL("/splash_screen_thumbnail.jpg", Astro.site).href;
+---
+
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonicalUrl} />
+
+<meta property="og:title" content={shareTitle} />
+<meta property="og:type" content="website" />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={shareImage} />
+<meta property="og:url" content={canonicalUrl} />
+<meta name="twitter:card" content="summary_large_image" />

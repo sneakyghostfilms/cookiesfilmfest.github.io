@@ -1,6 +1,7 @@
 ---
 import "../styles/index.css";
 import "@fontsource-variable/inter";
+import PageMeta from "../components/page-meta.astro";
 import { comedyFestivals, comedyFestivalsLastUpdated } from "../data/comedy-festivals.js";
 import { buildFestivalListSchema } from "../utils/festival-list-schema.js";
 
@@ -8,7 +9,6 @@ const { generator } = Astro;
 const title = `Comedy Film Festivals: ${comedyFestivals.length} Around the World to Submit To`;
 const description = `A list of ${comedyFestivals.length} comedy film festivals around the world, with location, month and a direct link to submit your film.`;
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
-const shareImage = new URL("/splash_screen_thumbnail.jpg", Astro.site).href;
 
 // Helper function to generate Google Maps URL for a location
 function getGoogleMapsUrl(city: string, state: string | null, country: string) {
@@ -40,17 +40,7 @@ const structuredData = buildFestivalListSchema({
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <meta name="generator" content={generator} />
 
-    <title>{title}</title>
-    <meta name="description" content={description} />
-    <link rel="canonical" href={canonicalUrl} />
-
-    <!-- social media -->
-    <meta property="og:title" content={title} />
-    <meta property="og:type" content="website" />
-    <meta property="og:description" content={description} />
-    <meta property="og:image" content={shareImage} />
-    <meta property="og:url" content={canonicalUrl} />
-    <meta name="twitter:card" content="summary_large_image" />
+    <PageMeta title={title} description={description} />
 
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 

@@ -1,5 +1,6 @@
 ---
 import "../../styles/index.css";
+import PageMeta from "../../components/page-meta.astro";
 import { festival2026, awardCategories2026 } from "../../data/festival2026.js";
 
 const scheduleBlocks = festival2026.blocks;
@@ -13,8 +14,10 @@ const scheduleBlocks = festival2026.blocks;
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <meta name="generator" content={Astro.generator} />
 
-    <title>Cookies & Comedy Film Festival - 2026 Festival Recap</title>
-    <meta name="description" content="Recap of the 2026 Cookies & Comedy Film Festival at the Harris Theater in Pittsburgh" />
+    <PageMeta
+      title="Cookies & Comedy Film Festival - 2026 Festival Recap"
+      description="Recap of the 2026 Cookies & Comedy Film Festival at the Harris Theater in Pittsburgh"
+    />
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">

@@ -1,6 +1,7 @@
 ---
 import "../styles/index.css";
 import "@fontsource-variable/inter";
+import PageMeta from "../components/page-meta.astro";
 
 const { generator } = Astro;
 const description = "Travel and parking information for the Cookies and Comedy Film Festival on March 14, 2026";
@@ -15,13 +16,11 @@ const lastUpdated = "January 5, 2026";
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <meta name="generator" content={generator} />
 
-    <title>Travel & Logistics | Cookies and Comedy Film Festival</title>
-    <meta name="description" content={description} />
-
-    <!-- social media -->
-    <meta property="og:title" content="Travel & Logistics - March 14, 2026" />
-    <meta property="og:type" content="website" />
-    <meta property="og:description" content={description} />
+    <PageMeta
+      title="Travel & Logistics | Cookies and Comedy Film Festival"
+      description={description}
+      shareTitle="Travel & Logistics - March 14, 2026"
+    />
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">

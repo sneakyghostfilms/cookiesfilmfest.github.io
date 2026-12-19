@@ -10,9 +10,9 @@ const { title, id } = Astro.props;
 <section id={id} class="flex scroll-mt-24 flex-col items-center gap-4 space-y-8">
   <div class="flex flex-col items-center gap-4">
     <slot name="eyebrow" />
-    <h1 class="section-title">
+    <h2 class="section-title">
       {title}
-    </h1>
+    </h2>
     <div class="title-underline"></div>
   </div>
   <div class="w-full">

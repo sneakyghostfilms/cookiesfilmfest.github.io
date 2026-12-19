@@ -54,6 +54,16 @@ export const comedyFestivals = [
     submissionUrl: "https://filmfreeway.com/AtlantaComedyFilmFestival",
   },
   {
+    name: "Austin Comedy Film Festival",
+    city: "Austin",
+    state: "TX",
+    country: "USA",
+    month: "September",
+    website:
+      "https://filmfestivalcircuit.com/festival/austin-comedy-film-festival",
+    submissionUrl: "https://filmfreeway.com/AustinComedyFilmFestival",
+  },
+  {
     name: "Begur Costa Brava Film Fest",
     city: "Begur",
     state: null,
@@ -62,6 +72,15 @@ export const comedyFestivals = [
     website: "https://begurfilmfest.com",
     submissionUrl:
       "https://filmfreeway.com/FestivalInternacionaldeCinemadeComediadeBegur",
+  },
+  {
+    name: "Black Women in Comedy Film Festival",
+    city: "Los Angeles",
+    state: "CA",
+    country: "USA",
+    month: "October",
+    website: "https://www.bwicf.org/",
+    submissionUrl: "https://filmfreeway.com/BlackWomeninComedyFilmFestival",
   },
   {
     name: "BoneBat Comedy of Horrors Film Fest",
@@ -100,6 +119,15 @@ export const comedyFestivals = [
     submissionUrl: "https://filmfreeway.com/CICFF",
   },
   {
+    name: "Comedy & Crime ShortFilmFest",
+    city: "Preetz",
+    state: null,
+    country: "Germany",
+    month: "September",
+    website: "https://comedy-crime.org/",
+    submissionUrl: "https://filmfreeway.com/ComedyandCrimeShortFilmFest",
+  },
+  {
     name: "Comedy Campout",
     city: "Twentynine Palms",
     state: "CA",
@@ -107,6 +135,15 @@ export const comedyFestivals = [
     month: "April",
     website: "https://www.desertcomedycampout.com/",
     submissionUrl: "https://filmfreeway.com/ComedyCampout",
+  },
+  {
+    name: "Comedy Europe Film Festival",
+    city: "Plovdiv",
+    state: null,
+    country: "Bulgaria",
+    month: "April",
+    website: "https://ceff.bg/en/",
+    submissionUrl: "https://filmfreeway.com/CEFFest",
   },
   {
     name: "COMEDY FEST - Isle of Laughter",
@@ -156,6 +193,15 @@ export const comedyFestivals = [
       "https://filmfreeway.com/DublinInternationalComedyFilmFestivalDICFF",
   },
   {
+    name: "East Bay Comedy Festival",
+    city: "Oakland",
+    state: "CA",
+    country: "USA",
+    month: "November",
+    website: "https://fishnetsfilm.org/eastbaycomedy/",
+    submissionUrl: "https://filmfreeway.com/EastBayComedyFestival",
+  },
+  {
     name: "Festival de Cine de Comedia de Tarazona y el Moncayo",
     city: "Tarazona",
     state: null,
@@ -164,6 +210,15 @@ export const comedyFestivals = [
     website: "https://www.cinetarazonaymoncayo.es",
     submissionUrl:
       "https://filmmakers.festhome.com/en/festival/festival-de-cine-de-comedia-de-tarazona-y-el-moncayo",
+  },
+  {
+    name: "Festival de Nouvelle Comédie",
+    city: "Paris",
+    state: null,
+    country: "France",
+    month: "November",
+    website: "https://www.nouvellecomedie.fr/",
+    submissionUrl: "https://filmfreeway.com/NouvelleComedie",
   },
   {
     name: "Festival du Court Métrage d'Humour de Meudon",
@@ -193,6 +248,15 @@ export const comedyFestivals = [
     website: "https://festivalrir.com",
     submissionUrl:
       "https://filmmakers.festhome.com/en/festival/rir-festival-internacional-de-curtametraxes-de-comedia",
+  },
+  {
+    name: "FIFES Comedy Film Festival",
+    city: "Luka",
+    state: null,
+    country: "Croatia",
+    month: "October",
+    website: "https://www.ffval.eu/fifes",
+    submissionUrl: "https://filmfreeway.com/FIFESfilmfestivaloflaughter",
   },
   {
     name: "FILM@Vail Comedy Festival",
@@ -256,6 +320,15 @@ export const comedyFestivals = [
     month: "November",
     website: "https://gigglefilmfestival.org",
     submissionUrl: "https://filmfreeway.com/GiggleFilmFestival",
+  },
+  {
+    name: "Giggleshitz Camp Comedy Film Fest",
+    city: "Los Angeles",
+    state: "CA",
+    country: "USA",
+    month: "March",
+    website: "https://www.skiptownplayhouse.com/giggleshitzfilmfestival",
+    submissionUrl: "https://filmfreeway.com/Giggleshitz",
   },
   {
     name: "Georgia Comedy Film Festival",
@@ -439,6 +512,24 @@ export const comedyFestivals = [
     submissionUrl: "https://filmfreeway.com/LaughingDogComedyFilmFestival",
   },
   {
+    name: "Laughing Gas Comedy Festival",
+    city: "Culver City",
+    state: "CA",
+    country: "USA",
+    month: "May",
+    website: "https://filmfreeway.com/LaughingGasFilmFestival",
+    submissionUrl: "https://filmfreeway.com/LaughingGasFilmFestival",
+  },
+  {
+    name: "Lilius Short Comedy Festival",
+    city: "Santa Marinella",
+    state: null,
+    country: "Italy",
+    month: "July",
+    website: "https://www.liliusevents.it/en/",
+    submissionUrl: "https://filmfreeway.com/LiliusShortComedyFestival",
+  },
+  {
     name: "Lit Laughs International Comedy Film Festival",
     city: "Harrogate",
     state: null,
@@ -617,6 +708,15 @@ export const comedyFestivals = [
     submissionUrl: "https://filmfreeway.com/RhinoComedyShortsFilmFestival",
   },
   {
+    name: "Romcom Film Festival",
+    city: "Santa Barbara",
+    state: "CA",
+    country: "USA",
+    month: "April",
+    website: "https://romcomfilmfestival.com",
+    submissionUrl: "https://filmfreeway.com/RomcomFilmFestival",
+  },
+  {
     name: "Short Com International Comedy Film and Animation Festival",
     city: "London",
     state: null,
@@ -669,6 +769,15 @@ export const comedyFestivals = [
     month: "September",
     website: "https://www.ticaff.com/",
     submissionUrl: "https://filmfreeway.com/TICAFF",
+  },
+  {
+    name: "The Laugh Reel Film Festival",
+    city: "Kelso",
+    state: "WA",
+    country: "USA",
+    month: "November",
+    website: "https://filmfreeway.com/LaughReelFilmFest",
+    submissionUrl: "https://filmfreeway.com/LaughReelFilmFest",
   },
   {
     name: "The Muses Comedy Horror Film Festival",

@@ -551,5 +551,89 @@
     "city": "Los Angeles",
     "state": "CA",
     "country": "USA"
+  },
+  "Austin Comedy Film Festival": {
+    "lat": 30.2649261,
+    "lng": -97.7474086,
+    "city": "Austin",
+    "state": "TX",
+    "country": "USA"
+  },
+  "Black Women in Comedy Film Festival": {
+    "lat": 34.0536923,
+    "lng": -118.2427676,
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA"
+  },
+  "Comedy & Crime ShortFilmFest": {
+    "lat": 54.2359233,
+    "lng": 10.2818352,
+    "city": "Preetz",
+    "state": null,
+    "country": "Germany"
+  },
+  "Comedy Europe Film Festival": {
+    "lat": 42.1418541,
+    "lng": 24.7499297,
+    "city": "Plovdiv",
+    "state": null,
+    "country": "Bulgaria"
+  },
+  "East Bay Comedy Festival": {
+    "lat": 37.8044557,
+    "lng": -122.271356,
+    "city": "Oakland",
+    "state": "CA",
+    "country": "USA"
+  },
+  "Festival de Nouvelle Comédie": {
+    "lat": 48.8534951,
+    "lng": 2.3483915,
+    "city": "Paris",
+    "state": null,
+    "country": "France"
+  },
+  "FIFES Comedy Film Festival": {
+    "lat": 45.9592451,
+    "lng": 15.8204098,
+    "city": "Luka",
+    "state": null,
+    "country": "Croatia"
+  },
+  "Giggleshitz Camp Comedy Film Fest": {
+    "lat": 34.0536923,
+    "lng": -118.2427676,
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA"
+  },
+  "Laughing Gas Comedy Festival": {
+    "lat": 34.0211224,
+    "lng": -118.396466,
+    "city": "Culver City",
+    "state": "CA",
+    "country": "USA"
+  },
+  "Lilius Short Comedy Festival": {
+    "lat": 42.0354641,
+    "lng": 11.867938,
+    "city": "Santa Marinella",
+    "state": null,
+    "country": "Italy"
+  },
+  "The Laugh Reel Film Festival": {
+    "lat": 46.1421249,
+    "lng": -122.905299,
+    "city": "Kelso",
+    "state": "WA",
+    "country": "USA"
+  },
+  "Romcom Film Festival": {
+    "lat": 34.4221319,
+    "lng": -119.702667,
+    "city": "Santa Barbara",
+    "state": "CA",
+    "country": "USA"
   }
 }

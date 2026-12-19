@@ -1,3 +1,5 @@
+export const comedyFestivalsLastUpdated = "December 2026";
+
 export const comedyFestivals = [
   {
     name: "1 World Comedy Film Festival",

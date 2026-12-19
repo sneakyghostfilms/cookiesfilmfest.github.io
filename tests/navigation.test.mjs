@@ -46,8 +46,8 @@ test('both menus list Resources with PropSnagger first, opening in a new tab', (
   for (const anchors of menus) {
     assert.deepEqual(anchors.map(anchor => anchor.link), [
       ['https://propsnagger.com', 'PropSnagger'],
-      ['/pa-festivals', 'PA Fests'],
-      ['/comedy-festivals', 'Comedy Fests'],
+      ['/pa-festivals/', 'PA Fests'],
+      ['/comedy-festivals/', 'Comedy Fests'],
     ]);
     assert.match(anchors[0].attrs, /target="_blank"/);
     assert.match(anchors[0].attrs, /rel="noopener noreferrer"/);

@@ -1,10 +1,14 @@
 ---
 import "../styles/index.css";
 import "@fontsource-variable/inter";
-import { comedyFestivals } from "../data/comedy-festivals.js";
+import { comedyFestivals, comedyFestivalsLastUpdated } from "../data/comedy-festivals.js";
+import { buildFestivalListSchema } from "../utils/festival-list-schema.js";
 
 const { generator } = Astro;
-const description = "A comprehensive list of comedy film festivals around the world";
+const title = `Comedy Film Festivals: ${comedyFestivals.length} Around the World to Submit To`;
+const description = `A list of ${comedyFestivals.length} comedy film festivals around the world, with location, month and a direct link to submit your film.`;
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
+const shareImage = new URL("/splash_screen_thumbnail.jpg", Astro.site).href;
 
 // Helper function to generate Google Maps URL for a location
 function getGoogleMapsUrl(city: string, state: string | null, country: string) {
@@ -19,6 +23,13 @@ function getGoogleMapsUrl(city: string, state: string | null, country: string) {
 function formatLocation(city: string, state: string | null) {
   return state ? `${city}, ${state}` : city;
 }
+
+const structuredData = buildFestivalListSchema({
+  name: "Comedy Film Festivals Around the World",
+  description,
+  url: canonicalUrl,
+  festivals: comedyFestivals,
+});
 ---
 
 <!doctype html>
@@ -29,13 +40,19 @@ function formatLocation(city: string, state: string | null) {
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <meta name="generator" content={generator} />
 
-    <title>Comedy Film Festivals Around the World | Cookies and Comedy Film Festival</title>
+    <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
 
     <!-- social media -->
-    <meta property="og:title" content="Comedy Film Festivals Around the World" />
+    <meta property="og:title" content={title} />
     <meta property="og:type" content="website" />
     <meta property="og:description" content={description} />
+    <meta property="og:image" content={shareImage} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -186,10 +203,25 @@ function formatLocation(city: string, state: string | null) {
 
       .section-subtitle {
         text-align: center;
-        margin-bottom: 2rem;
+        margin-bottom: 0.75rem;
         font-size: 1.1rem;
         font-weight: 500;
         color: var(--color-text);
+      }
+
+      .section-intro {
+        text-align: center;
+        max-width: 44rem;
+        margin: 0 auto 0.5rem;
+        color: var(--color-text);
+      }
+
+      .last-updated {
+        text-align: center;
+        margin-bottom: 2rem;
+        font-size: 0.9rem;
+        font-style: italic;
+        color: var(--color-text-offset);
       }
 
       /* Sort controls */
@@ -501,6 +533,12 @@ function formatLocation(city: string, state: string | null) {
         <p class="section-subtitle">
           Discover {comedyFestivals.length} comedy film festivals from around the globe
         </p>
+        <p class="section-intro">
+          A list of comedy film festivals you can submit to, maintained by
+          the <a href="/">Cookies &amp; Comedy Film Festival</a> team. Each entry shows
+          where and when, along with websites and submission links.
+        </p>
+        <p class="last-updated">Last updated {comedyFestivalsLastUpdated}</p>
 
         <div class="sort-controls">
           <span class="sort-label">Sort by:</span>

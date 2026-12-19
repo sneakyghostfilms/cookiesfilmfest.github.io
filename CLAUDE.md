@@ -34,6 +34,7 @@ This is the Cookies and Comedy Film Festival website - a static site built with 
 - `src/data/` - Festival data (festival2025.js contains all film/schedule data)
 - `src/assets/` - Images and other assets
 - `src/styles/` - Global styles and theme configuration
+- `src/utils/` - Shared helpers (festival-list-schema.js builds the schema.org structured data for the two festival list pages)
 
 ### Key Components Architecture
 - **Main Page Flow** (index.astro): Header → Splash → Mission → Event → Awards → Submission → Contact
@@ -45,6 +46,7 @@ This is the Cookies and Comedy Film Festival website - a static site built with 
 - **Build Process**: Pushes to main branch trigger build and deploy to cookiesfilmfest.com
 - **Node Version**: 22
 - **Static Assets**: Built to `dist/` directory with .nojekyll file for GitHub Pages
+- **Sitemap**: `@astrojs/sitemap` generates `sitemap-index.xml` on every build; `public/robots.txt` points to it
 
 ## Development Notes
 

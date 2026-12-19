@@ -41,7 +41,7 @@ This is the Cookies and Comedy Film Festival website - a static site built with 
 - **Main Page Flow** (index.astro): Header → Splash → Mission → Event → Awards → Submission → Contact
 - **Festival Data**: All 2025 festival data (films, schedules, awards) is centralized in `src/data/festival2025.js`
 - **Theming**: CSS variables defined in `src/styles/theme.css` mapped to Tailwind utilities
-- **Festival date**: written out in `src/pages/index.astro` (meta description and the `eventData` structured data), `src/components/splash.astro` and `src/components/mission.astro`; update all of them when the date changes
+- **Festival date**: written out in `src/pages/index.astro` (meta description and the `eventData` structured data), `src/components/splash.astro`, `src/components/mission.astro` and `src/pages/travel.astro`; update all of them when the date changes
 
 ### Deployment
 - **GitHub Pages**: Automated deployment via `.github/workflows/deploy.yml`

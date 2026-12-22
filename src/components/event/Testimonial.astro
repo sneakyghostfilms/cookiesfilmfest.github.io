@@ -1,25 +1,27 @@
 ---
 interface Props {
   quote?: string;
-  videoId?: string;
+  video?: string;
   author: string;
   context?: string;
 }
 
-const { quote, videoId, author, context } = Astro.props;
+const { quote, video, author, context } = Astro.props;
+const videoBase = video && `/assets/testimonials/${video}`;
 ---
 
-<div class:list={["testimonial", { "testimonial-with-video": videoId }]}>
-  {videoId && (
+<div class:list={["testimonial", { "testimonial-with-video": video }]}>
+  {videoBase && (
     <div class="testimonial-video">
-      <iframe
-        src={`https://www.youtube.com/embed/${videoId}`}
-        title={`Interview with ${author}`}
-        loading="lazy"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-      ></iframe>
+      <video
+        controls
+        playsinline
+        preload="none"
+        poster={`${videoBase}-poster.webp`}
+        aria-label={`Interview with ${author}`}
+      >
+        <source src={`${videoBase}.mp4`} type="video/mp4" />
+      </video>
     </div>
   )}
   {quote && <p class="testimonial-quote">"{quote}"</p>}
@@ -59,12 +61,12 @@ const { quote, videoId, author, context } = Astro.props;
     background: #000;
   }
 
-  .testimonial-video iframe {
+  .testimonial-video video {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
-    border: none;
+    object-fit: cover;
   }
 
   .testimonial-quote {

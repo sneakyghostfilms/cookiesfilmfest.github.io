@@ -27,17 +27,17 @@ const testimonials = [
 
 const videoTestimonials = [
   {
-    videoId: "ODQBoQ5jIZw",
+    video: "marco-falcucci",
     author: "Marco Falcucci",
     context: "The Stool With Pants And Shoes On",
   },
   {
-    videoId: "4eNMQoukO_k",
+    video: "bryn-berg",
     author: "Bryn Berg",
     context: "Middle Age Inappropriate",
   },
   {
-    videoId: "uBW5TAI_H_0",
+    video: "zach-aaron",
     author: "Zach Aaron",
     context: "Cookies",
   },
@@ -167,7 +167,7 @@ const videoTestimonials = [
           <div class="testimonial-container">
             <div class="testimonial-videos">
               {videoTestimonials.map((t) => (
-                <Testimonial videoId={t.videoId} author={t.author} context={t.context} />
+                <Testimonial video={t.video} author={t.author} context={t.context} />
               ))}
             </div>
             <div class="testimonial-content">
